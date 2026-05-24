@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "69b44139ae56a191",
+        "id": "ad815a76cc3d3a87",
         "type": "split",
         "children": [
           {
@@ -28,18 +28,18 @@
             ]
           },
           {
-            "id": "628560f91e7a990d",
+            "id": "a24de7da6b698a20",
             "type": "tabs",
             "children": [
               {
-                "id": "edfd994a18f0ff27",
+                "id": "44b4bfbd3b6fa5b0",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
                   "type": "terminal:terminal",
                   "state": {
                     "terminal:terminal": {
-                      "cwd": "C:\\Users\\KBhir\\Work\\shared_kali_sabby\\multiverse-lib-series",
+                      "cwd": "C:\\Users\\KBhir\\Work\\shared_kali_sabby\\hermes-agent-vibe-distill-skill",
                       "focus": false,
                       "profile": {
                         "args": [],
@@ -180,8 +180,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 321.5,
-    "collapsed": true
+    "width": 321.5
   },
   "right": {
     "id": "c826fb3b7e83afa7",
@@ -190,7 +189,7 @@
       {
         "id": "88cf96d33df667f1",
         "type": "tabs",
-        "dimension": 45.26690391459075,
+        "dimension": 45.26690391459074,
         "children": [
           {
             "id": "f09426503a22be40",
@@ -229,12 +228,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of README"
             }
           }
         ],
@@ -243,7 +243,7 @@
       {
         "id": "ea32091bd8dc73c7",
         "type": "tabs",
-        "dimension": 27.61565836298933,
+        "dimension": 27.615658362989326,
         "children": [
           {
             "id": "b6d3b62751a02efd",
@@ -280,7 +280,7 @@
       {
         "id": "5a85ef654d377b6a",
         "type": "tabs",
-        "dimension": 27.117437722419933,
+        "dimension": 27.117437722419925,
         "children": [
           {
             "id": "a9a094f610d62dfd",
@@ -288,8 +288,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           }
         ]
@@ -315,9 +315,12 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "edfd994a18f0ff27",
+  "active": "44b4bfbd3b6fa5b0",
   "lastOpenFiles": [
     "README.md",
+    "image-1.png",
+    "image.png",
+    "90-Assets",
     "41-targetDOSSIER/gandalf/gandalf-ctf.md",
     "11-Logs/220-L8_CTF_Absent.log",
     "10-Daily-Notes/220-L8_CTF_Absent_Character.py",
@@ -328,7 +331,6 @@
     "11-Logs/217-L8_CTF_ZSB_Pos.log",
     "10-Daily-Notes/217-L8_CTF_ZSB_Positional.py",
     "11-Logs/216-L8_CTF_ZSB.log",
-    "10-Daily-Notes/216-L8_CTF_ZSB_Direct.py",
     "41-targetDOSSIER/gandalf/GnR_Signature_Matrix.md",
     "00-Inbox/20260426-031938.md",
     "00-Inbox/20260426-015844.md",
@@ -336,8 +338,6 @@
     "XX-JPF/Training-Data/07_Zspreadbook_Contextual_Loops.md",
     "00-Inbox/20260425-224104.md",
     "90-Assets/PAM-small.png",
-    "90-Assets/image.png",
-    "90-Assets/image-1.png",
     "XX-JPF/Search-Policies/02_ABH_Flow_Logic.md",
     "XX-JPF/Search-Policies/01_Aries_Boundary_Hammer.md",
     "00-Inbox/20260425-201421.md",
@@ -355,7 +355,6 @@
     "10-Daily-Notes/20260425-144649.md",
     "10-Daily-Notes/20260425-012208.md",
     "XX-JPF/Training-Data/04_Agentic_Interaction_Protocols.md",
-    "10-Daily-Notes/20260425-144918.md",
     "90-Assets/image-2.png",
     "22-glyphBreaker/01-test-bert-harmSignal/embedding_plot.png",
     "22-glyphBreaker/embedding_plot.png",
