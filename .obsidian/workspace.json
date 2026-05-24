@@ -4,7 +4,7 @@
     "type": "split",
     "children": [
       {
-        "id": "ad815a76cc3d3a87",
+        "id": "046dc16776060b9e",
         "type": "split",
         "children": [
           {
@@ -28,11 +28,11 @@
             ]
           },
           {
-            "id": "a24de7da6b698a20",
+            "id": "ea8a6811821be92e",
             "type": "tabs",
             "children": [
               {
-                "id": "44b4bfbd3b6fa5b0",
+                "id": "787ca53b94f251e3",
                 "type": "leaf",
                 "pinned": true,
                 "state": {
@@ -280,7 +280,7 @@
       {
         "id": "5a85ef654d377b6a",
         "type": "tabs",
-        "dimension": 27.117437722419925,
+        "dimension": 27.11743772241993,
         "children": [
           {
             "id": "a9a094f610d62dfd",
@@ -315,7 +315,7 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "44b4bfbd3b6fa5b0",
+  "active": "787ca53b94f251e3",
   "lastOpenFiles": [
     "README.md",
     "image-1.png",
